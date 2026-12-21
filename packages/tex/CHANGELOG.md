@@ -1,5 +1,13 @@
 # @vectojs/tex
 
+## 0.1.6
+
+### Patch Changes
+
+- fix(tex): add 31 missing common glyphs to subset corpus (671 -> 702 glyphs across 15 faces).
+
+  Covers long/implication arrows (`\Longrightarrow`, `\Longleftarrow`, `\Longleftrightarrow`, `\implies`, `\iff`, `\mapsto`, `\longmapsto`, `\Leftrightarrow`, `\rightharpoonup`, `\nearrow`, `\searrow`), relations (`\equiv`, `\sim`, `\simeq`, `\cong`, `\propto`, `\ll`, `\gg`, `\mp`), logic/sets (`\nexists`, `\subseteq`, `\varnothing`), geometry/calculus (`\iint`, `\ddots`, `\angle`, `\perp`, `\parallel`), and symbols (`\Im`, `\aleph`, `\dagger`, `\blacksquare`, `\square`).
+
 ## 0.1.5
 
 ### Patch Changes

@@ -168,6 +168,12 @@ const DEFAULT_CORPUS = [
   'i = \\left\\lfloor \\frac{x}{S} \\right\\rfloor, \\quad j = \\left\\lfloor \\frac{y}{S} \\right\\rfloor',
   'x = \\begin{cases} 2i & i \\geq 0 \\\\ -2i - 1 & i < 0 \\end{cases} \\qquad y = \\begin{cases} 2j & j \\geq 0 \\\\ -2j - 1 & j < 0 \\end{cases}',
   'H(i, j) = \\frac{(x + y)(x + y + 1)}{2} + y',
+  // Common arrows, relations, logic, geometry, calculus, and special symbols.
+  '\\Longrightarrow \\Longleftarrow \\Longleftrightarrow \\implies \\iff \\mapsto \\longmapsto \\Leftrightarrow \\rightharpoonup \\nearrow \\searrow',
+  '\\equiv \\sim \\simeq \\cong \\propto \\ll \\gg \\mp',
+  '\\nexists \\subseteq \\varnothing',
+  '\\iint \\ddots \\angle \\perp \\parallel',
+  '\\Im \\aleph \\dagger \\blacksquare \\square',
 ];
 
 /** The full table's glyph map: face -> codepoint (as string) -> outline. */
